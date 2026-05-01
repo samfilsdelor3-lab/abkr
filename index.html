@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aboubakar Daoud — Portfolio</title>
+    <!-- CSS unique pour tout le site -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <!-- Nom/Logo à gauche -->
+        <div class="nav-logo">
+            <!-- Remplacer par vos initiales ou votre prénom -->
+            <span>Aboubakar</span> Daoud
+        </div>
+
+        <!-- Liens du menu à droite -->
+        <ul>
+            <li><a href="index.html" class="actif">Accueil</a></li>
+            <li><a href="apropos.html">À Propos</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== SECTION HÉROS ========== -->
+    <!-- C'est la grande section d'accueil qui prend tout l'écran -->
+    <header class="hero">
+        <div class="hero-contenu">
+
+            <!-- Petit badge en haut -->
+            <span class="salutation">👋 Bonjour, je suis</span>
+
+            <!-- Votre nom en très grand -->
+            <h1>
+                Aboubakar Daoud
+            </h1>
+
+            <!-- Votre rôle / titre -->
+            <p class="description">
+                Étudiant en L1 Informatique à l'ENASTIC &mdash; passionné par le développement web,
+                les réseaux et les nouvelles technologies.
+            </p>
+
+            <!-- Boutons d'action -->
+            <div class="hero-boutons">
+                <a href="portfolio.html" class="btn-principal">Voir mon Portfolio</a>
+                <a href="contact.html"   class="btn-secondaire">Me Contacter</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ========== SECTION CHIFFRES CLÉS ========== -->
+    <!-- Petite section de statistiques pour faire pro -->
+    <section style="background-color: #12121A; padding: 50px; max-width: 100%;">
+        <div style="max-width: 900px; margin: 0 auto; display: flex; justify-content: center; gap: 60px; text-align: center; flex-wrap: wrap;">
+
+            <div>
+                <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: #00C9A7; font-weight: 900;">3+</div>
+                <div style="font-size: 13px; color: #A0A0B8; text-transform: uppercase; letter-spacing: 1px;">Projets réalisés</div>
+            </div>
+
+            <div>
+                <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: #00C9A7; font-weight: 900;">5</div>
+                <div style="font-size: 13px; color: #A0A0B8; text-transform: uppercase; letter-spacing: 1px;">Langages appris</div>
+            </div>
+
+            <div>
+                <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: #00C9A7; font-weight: 900;">1</div>
+                <div style="font-size: 13px; color: #A0A0B8; text-transform: uppercase; letter-spacing: 1px;">An de formation</div>
+            </div>
+
+            <div>
+                <div style="font-family: 'Playfair Display', serif; font-size: 42px; color: #00C9A7; font-weight: 900;">∞</div>
+                <div style="font-size: 13px; color: #A0A0B8; text-transform: uppercase; letter-spacing: 1px;">Curiosité</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== SECTION SERVICES / CE QUE JE FAIS ========== -->
+    <section>
+        <div class="titre-section">
+            <h2>Ce que je fais</h2>
+            <div class="ligne"></div>
+        </div>
+
+        <!-- 3 cartes de services côte à côte -->
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-top: 20px;">
+
+            <!-- Service 1 -->
+            <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 12px; padding: 30px; text-align: center; transition: border-color 0.25s;"
+                 onmouseover="this.style.borderColor='#00C9A7'" onmouseout="this.style.borderColor='#2A2A3E'">
+                <div style="font-size: 40px; margin-bottom: 16px;">🌐</div>
+                <h3 style="color: #E8E8F0; font-size: 17px; margin-bottom: 10px;">Développement Web</h3>
+                <p style="font-size: 13px; color: #A0A0B8;">
+                    Création de sites web statiques et dynamiques avec HTML, CSS
+                    et des bases en JavaScript.
+                </p>
+            </div>
+
+            <!-- Service 2 -->
+            <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 12px; padding: 30px; text-align: center; transition: border-color 0.25s;"
+                 onmouseover="this.style.borderColor='#00C9A7'" onmouseout="this.style.borderColor='#2A2A3E'">
+                <div style="font-size: 40px; margin-bottom: 16px;">💻</div>
+                <h3 style="color: #E8E8F0; font-size: 17px; margin-bottom: 10px;">Programmation</h3>
+                <p style="font-size: 13px; color: #A0A0B8;">
+                    Développement d'algorithmes et de programmes en C, Python
+                    et initiation à la programmation orientée objet.
+                </p>
+            </div>
+
+            <!-- Service 3 -->
+            <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 12px; padding: 30px; text-align: center; transition: border-color 0.25s;"
+                 onmouseover="this.style.borderColor='#00C9A7'" onmouseout="this.style.borderColor='#2A2A3E'">
+                <div style="font-size: 40px; margin-bottom: 16px;">🔧</div>
+                <h3 style="color: #E8E8F0; font-size: 17px; margin-bottom: 10px;">Réseaux & Systèmes</h3>
+                <p style="font-size: 13px; color: #A0A0B8;">
+                    Notions fondamentales en architecture réseau, protocoles
+                    TCP/IP et administration de systèmes Linux.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer>
+        <p>© 2025-2026 <span>Aboubakar Daoud</span> — Étudiant L1 INFO, ENASTIC N'Djaména</p>
+    </footer>
+
+</body>
+</html>

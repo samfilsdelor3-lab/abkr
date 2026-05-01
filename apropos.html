@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aboubakar Daoud — À Propos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <div class="nav-logo"><span>Aboubakar</span> Daoud</div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html" class="actif">À Propos</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== EN-TÊTE DE PAGE ========== -->
+    <!-- Petit bandeau en haut de la page (pas de hero sur les sous-pages) -->
+    <div style="background: linear-gradient(135deg, #0A0A0F, #0D1520); padding: 60px 50px 40px; text-align: center; border-bottom: 1px solid #2A2A3E;">
+        <h1 style="font-family: 'Playfair Display', serif; font-size: 42px; color: #E8E8F0;">
+            À <span style="color: #00C9A7;">Propos</span>
+        </h1>
+        <p style="color: #A0A0B8; margin-top: 10px;">Mon parcours, mes compétences et ce qui me rend unique</p>
+    </div>
+
+    <!-- ========== CONTENU PRINCIPAL ========== -->
+    <section>
+        <!-- Présentation : photo + biographie côte à côte -->
+        <div class="apropos-wrapper">
+
+            <!-- Photo de profil (à gauche) -->
+            <div class="profil-photo">
+                <!-- Remplacer par votre vraie photo -->
+                <img src="images/photo.jpg" alt="Photo de Aboubakar Daoud">
+
+                <!-- Petit encadré sous la photo -->
+                <div style="margin-top: 20px; background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 8px; padding: 16px; text-align: left;">
+                    <p style="font-size: 12px; color: #00C9A7; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;">Disponibilité</p>
+                    <p style="font-size: 13px; color: #E8E8F0;">✅ Disponible pour projets</p>
+                    <p style="font-size: 13px; color: #A0A0B8; margin-top: 4px;">Stage / Collaboration</p>
+                </div>
+            </div>
+
+            <!-- Biographie (à droite) -->
+            <div class="bio-texte">
+                <h2>Aboubakar Daoud</h2>
+                <p class="role">Étudiant L1 Informatique — ENASTIC</p>
+
+                <p>
+                    Je m'appelle Aboubakar Daoud, étudiant en première année de Licence en Informatique
+                    à l'École Nationale Supérieure des Technologies de l'Information et de la
+                    Communication (ENASTIC) à N'Djaména, Tchad.
+                </p>
+                <p>
+                    Passionné par la technologie depuis mon plus jeune âge, j'ai choisi cette filière
+                    pour transformer ma curiosité en compétences concrètes. Je m'intéresse particulièrement
+                    au développement web, à la sécurité informatique et aux réseaux.
+                </p>
+                <p>
+                    En dehors des études, j'aime résoudre des problèmes logiques, apprendre de nouveaux
+                    outils et contribuer à des projets qui ont un impact positif pour ma communauté.
+                </p>
+
+                <!-- Informations rapides en deux colonnes -->
+                <div class="infos-rapides">
+                    <div class="info-item">
+                        <span class="label">Nom :</span>
+                        <span>Aboubakar Daoud</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Niveau :</span>
+                        <span>L1 Informatique</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">École :</span>
+                        <span>ENASTIC</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Ville :</span>
+                        <span>N'Djaména, Tchad</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Email :</span>
+                        <span>aboubakar@email.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Langues :</span>
+                        <span>Français, Arabe</span>
+                    </div>
+                </div>
+
+                <!-- Télécharger CV -->
+                <a href="#" class="btn-principal" style="display: inline-block; margin-top: 10px;">
+                    📄 Télécharger mon CV
+                </a>
+            </div>
+
+        </div>
+
+        <!-- ---- Section Compétences ---- -->
+        <div style="margin-top: 60px;">
+            <div class="titre-section">
+                <h2>Mes Compétences</h2>
+                <div class="ligne"></div>
+            </div>
+
+            <!-- Les barres de compétences (en deux colonnes) -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px 50px; margin-top: 30px;">
+
+                <!-- Colonne gauche -->
+                <div>
+                    <!-- HTML -->
+                    <div class="barre-comp">
+                        <div class="nom-comp">
+                            <span>HTML</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="barre-fond">
+                            <div class="barre-remplie" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- CSS -->
+                    <div class="barre-comp">
+                        <div class="nom-comp">
+                            <span>CSS</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="barre-fond">
+                            <div class="barre-remplie" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Python -->
+                    <div class="barre-comp">
+                        <div class="nom-comp">
+                            <span>Python</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="barre-fond">
+                            <div class="barre-remplie" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne droite -->
+                <div>
+                    <!-- C -->
+                    <div class="barre-comp">
+                        <div class="nom-comp">
+                            <span>Langage C</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="barre-fond">
+                            <div class="barre-remplie" style="width: 65%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Réseaux -->
+                    <div class="barre-comp">
+                        <div class="nom-comp">
+                            <span>Réseaux</span>
+                            <span>55%</span>
+                        </div>
+                        <div class="barre-fond">
+                            <div class="barre-remplie" style="width: 55%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Linux -->
+                    <div class="barre-comp">
+                        <div class="nom-comp">
+                            <span>Linux</span>
+                            <span>50%</span>
+                        </div>
+                        <div class="barre-fond">
+                            <div class="barre-remplie" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ---- Section Centres d'intérêt ---- -->
+        <div style="margin-top: 60px;">
+            <div class="titre-section">
+                <h2>Centres d'Intérêt</h2>
+                <div class="ligne"></div>
+            </div>
+
+            <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-top: 30px;">
+                <!-- Chaque passe-temps -->
+                <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 10px; padding: 20px 25px; text-align: center; min-width: 120px;">
+                    <div style="font-size: 32px; margin-bottom: 8px;">💻</div>
+                    <p style="font-size: 13px; color: #E8E8F0;">Coding</p>
+                </div>
+                <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 10px; padding: 20px 25px; text-align: center; min-width: 120px;">
+                    <div style="font-size: 32px; margin-bottom: 8px;">📚</div>
+                    <p style="font-size: 13px; color: #E8E8F0;">Lecture</p>
+                </div>
+                <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 10px; padding: 20px 25px; text-align: center; min-width: 120px;">
+                    <div style="font-size: 32px; margin-bottom: 8px;">🎮</div>
+                    <p style="font-size: 13px; color: #E8E8F0;">Jeux Vidéo</p>
+                </div>
+                <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 10px; padding: 20px 25px; text-align: center; min-width: 120px;">
+                    <div style="font-size: 32px; margin-bottom: 8px;">⚽</div>
+                    <p style="font-size: 13px; color: #E8E8F0;">Football</p>
+                </div>
+                <div style="background: #1A1A28; border: 1px solid #2A2A3E; border-radius: 10px; padding: 20px 25px; text-align: center; min-width: 120px;">
+                    <div style="font-size: 32px; margin-bottom: 8px;">🎨</div>
+                    <p style="font-size: 13px; color: #E8E8F0;">Design</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer>
+        <p>© 2025-2026 <span>Aboubakar Daoud</span> — Étudiant L1 INFO, ENASTIC N'Djaména</p>
+    </footer>
+
+</body>
+</html>
